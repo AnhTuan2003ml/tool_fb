@@ -1,0 +1,369 @@
+{
+  "posts": {
+    "data": [
+      {
+        "created_time": "2025-04-20T10:07:41+0000",
+        "attachments": {
+          "data": [
+            {
+              "type": "profile_media"
+            }
+          ]
+        },
+        "privacy": {
+          "allow": "",
+          "deny": "",
+          "description": "Chỉ mình tôi",
+          "friends": "",
+          "value": "SELF"
+        },
+        "id": "100076928139745_680753791165553"
+      },
+      {
+        "created_time": "2025-01-26T04:06:46+0000",
+        "attachments": {
+          "data": [
+            {
+              "type": "video_autoplay"
+            }
+          ]
+        },
+        "privacy": {
+          "allow": "",
+          "deny": "",
+          "description": "Công khai",
+          "friends": "",
+          "value": "EVERYONE"
+        },
+        "id": "100076928139745_619203610653905"
+      },
+      {
+        "created_time": "2025-01-24T02:46:50+0000",
+        "attachments": {
+          "data": [
+            {
+              "type": "album"
+            }
+          ]
+        },
+        "privacy": {
+          "allow": "",
+          "deny": "",
+          "description": "Công khai",
+          "friends": "",
+          "value": "EVERYONE"
+        },
+        "id": "100076928139745_617794714128128"
+      },
+      {
+        "created_time": "2025-01-16T22:52:44+0000",
+        "attachments": {
+          "data": [
+            {
+              "type": "messenger_generic_template"
+            }
+          ]
+        },
+        "privacy": {
+          "allow": "",
+          "deny": "",
+          "description": "Công khai",
+          "friends": "",
+          "value": "EVERYONE"
+        },
+        "id": "100076928139745_612730684634531"
+      },
+      {
+        "created_time": "2025-01-16T22:51:14+0000",
+        "attachments": {
+          "data": [
+            {
+              "type": "multi_share_no_end_card"
+            }
+          ]
+        },
+        "privacy": {
+          "allow": "",
+          "deny": "",
+          "description": "Công khai",
+          "friends": "",
+          "value": "EVERYONE"
+        },
+        "id": "100076928139745_612729944634605"
+      },
+      {
+        "created_time": "2025-01-06T07:40:28+0000",
+        "attachments": {
+          "data": [
+            {
+              "type": "photo"
+            }
+          ]
+        },
+        "privacy": {
+          "allow": "",
+          "deny": "",
+          "description": "Công khai",
+          "friends": "",
+          "value": "EVERYONE"
+        },
+        "id": "100076928139745_605436095363990"
+      },
+      {
+        "created_time": "2024-12-22T11:05:12+0000",
+        "attachments": {
+          "data": [
+            {
+              "type": "photo"
+            }
+          ]
+        },
+        "privacy": {
+          "allow": "",
+          "deny": "",
+          "description": "Bạn bè của bạn",
+          "friends": "",
+          "value": "ALL_FRIENDS"
+        },
+        "id": "100076928139745_595209753053291"
+      },
+      {
+        "created_time": "2024-12-04T15:37:09+0000",
+        "attachments": {
+          "data": [
+            {
+              "type": "profile_media"
+            }
+          ]
+        },
+        "privacy": {
+          "allow": "",
+          "deny": "",
+          "description": "Chỉ mình tôi",
+          "friends": "",
+          "value": "SELF"
+        },
+        "id": "100076928139745_563878786186388"
+      },
+      {
+        "created_time": "2024-11-23T12:55:50+0000",
+        "attachments": {
+          "data": [
+            {
+              "type": "cover_photo"
+            }
+          ]
+        },
+        "privacy": {
+          "allow": "",
+          "deny": "",
+          "description": "Chỉ mình tôi",
+          "friends": "",
+          "value": "SELF"
+        },
+        "id": "100076928139745_1126792128967810"
+      },
+      {
+        "created_time": "2024-11-23T04:56:43+0000",
+        "attachments": {
+          "data": [
+            {
+              "type": "video_autoplay"
+            }
+          ]
+        },
+        "privacy": {
+          "allow": "",
+          "deny": "",
+          "description": "Chỉ mình tôi",
+          "friends": "",
+          "value": "SELF"
+        },
+        "id": "100076928139745_575425315031735"
+      },
+      {
+        "created_time": "2024-11-03T11:33:26+0000",
+        "attachments": {
+          "data": [
+            {
+              "type": "album"
+            }
+          ]
+        },
+        "privacy": {
+          "allow": "",
+          "deny": "",
+          "description": "Chỉ mình tôi",
+          "friends": "",
+          "value": "SELF"
+        },
+        "id": "100076928139745_561846236389643"
+      },
+      {
+        "created_time": "2024-08-26T19:13:36+0000",
+        "attachments": {
+          "data": [
+            {
+              "type": "video_autoplay"
+            }
+          ]
+        },
+        "privacy": {
+          "allow": "",
+          "deny": "",
+          "description": "Công khai",
+          "friends": "",
+          "value": "EVERYONE"
+        },
+        "id": "100076928139745_513689711205296"
+      },
+      {
+        "created_time": "2024-08-08T17:36:45+0000",
+        "attachments": {
+          "data": [
+            {
+              "type": "photo"
+            }
+          ]
+        },
+        "privacy": {
+          "allow": "",
+          "deny": "",
+          "description": "Công khai",
+          "friends": "",
+          "value": "EVERYONE"
+        },
+        "id": "100076928139745_501885015719099"
+      },
+      {
+        "created_time": "2024-07-23T17:50:50+0000",
+        "attachments": {
+          "data": [
+            {
+              "type": "photo"
+            }
+          ]
+        },
+        "privacy": {
+          "allow": "",
+          "deny": "",
+          "description": "Công khai",
+          "friends": "",
+          "value": "EVERYONE"
+        },
+        "id": "100076928139745_492221483352119"
+      },
+      {
+        "created_time": "2024-07-19T05:38:02+0000",
+        "attachments": {
+          "data": [
+            {
+              "type": "photo"
+            }
+          ]
+        },
+        "privacy": {
+          "allow": "",
+          "deny": "",
+          "description": "Công khai",
+          "friends": "",
+          "value": "EVERYONE"
+        },
+        "id": "100076928139745_489524176955183"
+      },
+      {
+        "created_time": "2024-07-17T02:06:07+0000",
+        "attachments": {
+          "data": [
+            {
+              "type": "photo"
+            }
+          ]
+        },
+        "privacy": {
+          "allow": "",
+          "deny": "",
+          "description": "Công khai",
+          "friends": "",
+          "value": "EVERYONE"
+        },
+        "id": "100076928139745_488248263749441"
+      },
+      {
+        "created_time": "2024-07-17T01:59:55+0000",
+        "attachments": {
+          "data": [
+            {
+              "type": "photo"
+            }
+          ]
+        },
+        "privacy": {
+          "allow": "",
+          "deny": "",
+          "description": "Bạn bè của bạn",
+          "friends": "",
+          "value": "ALL_FRIENDS"
+        },
+        "id": "100076928139745_488245820416352"
+      },
+      {
+        "created_time": "2024-07-07T23:52:52+0000",
+        "attachments": {
+          "data": [
+            {
+              "type": "photo"
+            }
+          ]
+        },
+        "privacy": {
+          "allow": "",
+          "deny": "",
+          "description": "Công khai",
+          "friends": "",
+          "value": "EVERYONE"
+        },
+        "id": "100076928139745_482881487619452"
+      },
+      {
+        "created_time": "2023-08-30T09:15:59+0000",
+        "attachments": {
+          "data": [
+            {
+              "type": "profile_media"
+            }
+          ]
+        },
+        "privacy": {
+          "allow": "",
+          "deny": "",
+          "description": "Chỉ mình tôi",
+          "friends": "",
+          "value": "SELF"
+        },
+        "id": "100076928139745_306206621953607"
+      },
+      {
+        "created_time": "2022-03-24T08:38:44+0000",
+        "attachments": {
+          "data": [
+            {
+              "type": "cover_photo"
+            }
+          ]
+        },
+        "privacy": {
+          "allow": "",
+          "deny": "",
+          "description": "Bạn bè",
+          "friends": "ALL_FRIENDS",
+          "value": "CUSTOM"
+        },
+        "id": "100076928139745_1016702782292286"
+      }
+    ],
+    "paging": {
+      "next": "https://graph.facebook.com/v24.0/100076928139745/posts?access_token=EAAGNO4a7r2wBP9NTwPEYD7e9YpACCBz9Tq7qGQrLq8DIb7wkPHOZBvJJEVM6G1C7jZBCehsZB6A7aHaN8ruLZCjggBZBK9fmxdPt9iI5ZCzUlVkFUwafivJz323sp0xOZA9XuFLkVAPZAr61ZAhe7CK8VQIGDIFlkXFvr8hKgOoYUehYEIJelMiPZAyshehZCWvlwZDZD&pretty=1&fields=created_time%2Cattachments%7Btype%7D%2Cprivacy&until=1648111124&since&__paging_token=enc_AdCwAo1tbw19o3w7TnXIZAvQve6ZBYzRbLalDn8DwPwFFpTAiZAfWigtKcXDuvXK1LUeTjrtXgVXZCsHrNwUNFZBr7dxEzvVFhZAvp2t5h8OY8XIxptAZDZD&__previous"
+    }
+  }
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "timestamp": "2025-11-12 06:27:51",
+    "profile_id": "aa2b789d-112a-4b69-90af-490908af21c8",
+    "user_id": "100013681742807",
+    "post_id": "100013681742807_2244005779398792",
+    "actual_order": 1,
+    "selected_order": 1,
+    "success": true,
+    "thread_id": 1
+  },
+  {
+    "timestamp": "2025-11-12 06:27:51",
+    "profile_id": "aa2b789d-112a-4b69-90af-490908af21c8",
+    "user_id": "100013681742807",
+    "post_id": "100013681742807_2041181346347904",
+    "actual_order": 2,
+    "selected_order": 2,
+    "success": true,
+    "thread_id": 1
+  },
+  {
+    "timestamp": "2025-11-12 06:27:51",
+    "profile_id": "aa2b789d-112a-4b69-90af-490908af21c8",
+    "user_id": "100013681742807",
+    "post_id": "100013681742807_1957420684723971",
+    "actual_order": 3,
+    "selected_order": 3,
+    "success": true,
+    "thread_id": 1
+  },
+  {
+    "timestamp": "2025-11-12 06:40:02",
+    "profile_id": "aa2b789d-112a-4b69-90af-490908af21c8",
+    "user_id": "100013681742807",
+    "post_id": "100013681742807_2244005779398792",
+    "actual_order": 1,
+    "selected_order": 1,
+    "success": true,
+    "thread_id": 1
+  },
+  {
+    "timestamp": "2025-11-12 06:40:02",
+    "profile_id": "aa2b789d-112a-4b69-90af-490908af21c8",
+    "user_id": "100013681742807",
+    "post_id": "100013681742807_2041181346347904",
+    "actual_order": 2,
+    "selected_order": 2,
+    "success": true,
+    "thread_id": 1
+  },
+  {
+    "timestamp": "2025-11-12 06:40:02",
+    "profile_id": "aa2b789d-112a-4b69-90af-490908af21c8",
+    "user_id": "100013681742807",
+    "post_id": "100013681742807_1957420684723971",
+    "actual_order": 3,
+    "selected_order": 3,
+    "success": true,
+    "thread_id": 1
+  },
+  {
+    "timestamp": "2025-11-12 06:47:28",
+    "profile_id": "aa2b789d-112a-4b69-90af-490908af21c8",
+    "user_id": "100013681742807",
+    "post_id": "100013681742807_2244005779398792",
+    "actual_order": 1,
+    "selected_order": 1,
+    "success": true,
+    "thread_id": 1
+  },
+  {
+    "timestamp": "2025-11-12 06:47:28",
+    "profile_id": "aa2b789d-112a-4b69-90af-490908af21c8",
+    "user_id": "100013681742807",
+    "post_id": "100013681742807_2041181346347904",
+    "actual_order": 2,
+    "selected_order": 2,
+    "success": true,
+    "thread_id": 1
+  },
+  {
+    "timestamp": "2025-11-12 06:47:28",
+    "profile_id": "aa2b789d-112a-4b69-90af-490908af21c8",
+    "user_id": "100013681742807",
+    "post_id": "100013681742807_1957420684723971",
+    "actual_order": 3,
+    "selected_order": 3,
+    "success": true,
+    "thread_id": 1
+  }
+]

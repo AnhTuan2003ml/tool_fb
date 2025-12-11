@@ -1,0 +1,1404 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1381</width>
+    <height>919</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">/* Global dark theme */
+QWidget {
+    background-color: #121212;
+    color: #E0E0E0;
+}
+
+QToolTip {
+    background-color: #2A2A2A;
+    color: #E0E0E0;
+    border: 1px solid #3A3A3A;
+}
+
+QScrollBar:vertical, QScrollBar:horizontal {
+    background: #1E1E1E;
+    margin: 0px;
+}
+QScrollBar::handle:vertical, QScrollBar::handle:horizontal {
+    background: #3A3A3A;
+    border-radius: 4px;
+}
+QScrollBar::handle:vertical:hover, QScrollBar::handle:horizontal:hover {
+    background: #4A4A4A;
+}
+
+QMenuBar, QMenu {
+    background-color: #121212;
+    color: #E0E0E0;
+}
+QMenu::item:selected {
+    background-color: #2A2A2A;
+}
+
+/* Tab Widget styling */
+QTabWidget::pane {
+    border: 1px solid #3A3A3A;
+    background: #1A1A1A;
+}
+QTabBar::tab {
+    background: #2A2A2A;
+    color: #E0E0E0;
+    padding: 8px 16px;
+    border: 1px solid #3A3A3A;
+    border-bottom: none;
+    border-radius: 4px 4px 0 0;
+    margin-right: 2px;
+}
+QTabBar::tab:selected {
+    background: #1A1A1A;
+    color: #FFFFFF;
+    font-weight: bold;
+}
+QTabBar::tab:hover {
+    background: #3A3A3A;
+}
+
+/* Inputs default */
+QLineEdit, QTextEdit, QPlainTextEdit, QSpinBox, QDoubleSpinBox, QComboBox {
+    background: #1E1E1E;
+    color: #E0E0E0;
+    border: 1px solid #3A3A3A;
+    border-radius: 6px;
+    padding: 4px 8px;
+}
+QLineEdit:focus, QTextEdit:focus, QPlainTextEdit:focus, QSpinBox:focus, QDoubleSpinBox:focus, QComboBox:focus {
+    border: 1px solid #64B5F6;
+}
+
+/* Tables default */
+QTableWidget, QTableView {
+    background: #121212;
+    gridline-color: #2A2A2A;
+    color: #E0E0E0;
+    selection-background-color: #1E3A5F;
+    selection-color: #E0E0E0;
+    border: 1px solid #2A2A2A;
+    border-radius: 6px;
+}
+QHeaderView::section {
+    background: #1A1A1A;
+    color: #E0E0E0;
+    border: 1px solid #2A2A2A;
+    padding: 6px;
+    font-weight: bold;
+}
+QTableCornerButton::section {
+    background: #1A1A1A;
+    border: 1px solid #2A2A2A;
+}
+
+/* Checkboxes */
+QCheckBox {
+    color: #E0E0E0;
+}
+QCheckBox::indicator {
+    width: 16px;
+    height: 16px;
+}
+QCheckBox::indicator:unchecked {
+    border: 1px solid #5A5A5A;
+    background: #1E1E1E;
+    border-radius: 3px;
+}
+QCheckBox::indicator:checked {
+    border: 1px solid #64B5F6;
+    background: #64B5F6;
+    border-radius: 3px;
+}
+</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QTabWidget" name="tabWidget">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>0</y>
+      <width>1361</width>
+      <height>871</height>
+     </rect>
+    </property>
+    <property name="currentIndex">
+     <number>0</number>
+    </property>
+    <widget class="QWidget" name="tab">
+     <attribute name="title">
+      <string>Tương tác</string>
+     </attribute>
+     <widget class="QTableWidget" name="table">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>370</y>
+        <width>611</width>
+        <height>461</height>
+       </rect>
+      </property>
+     </widget>
+     <widget class="QWidget" name="gridLayoutWidget_2">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>90</y>
+        <width>881</width>
+        <height>244</height>
+       </rect>
+      </property>
+      <layout class="QGridLayout" name="gridLayout_2">
+       <item row="4" column="1">
+        <layout class="QHBoxLayout" name="horizontalLayout_7">
+         <item>
+          <widget class="QSpinBox" name="post_id_from"/>
+         </item>
+         <item>
+          <widget class="QSpinBox" name="post_id_to"/>
+         </item>
+        </layout>
+       </item>
+       <item row="4" column="0">
+        <widget class="QLabel" name="label_7">
+         <property name="text">
+          <string>Tương tác bài (từ... đến ...)</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="1">
+        <widget class="QCheckBox" name="cmt_tc">
+         <property name="text">
+          <string>Bình luận  thủ công</string>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0" colspan="2">
+        <layout class="QHBoxLayout" name="horizontalLayout_6">
+         <item>
+          <widget class="QCheckBox" name="like">
+           <property name="text">
+            <string>👍</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QCheckBox" name="love">
+           <property name="text">
+            <string>❤</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QCheckBox" name="care">
+           <property name="text">
+            <string>😘</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QCheckBox" name="haha">
+           <property name="text">
+            <string>🤣</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QCheckBox" name="wow">
+           <property name="text">
+            <string>😮</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QCheckBox" name="sad">
+           <property name="text">
+            <string>😢</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QCheckBox" name="angry">
+           <property name="text">
+            <string>😡</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+       <item row="4" column="2">
+        <widget class="QPushButton" name="interaction_btn">
+         <property name="styleSheet">
+          <string notr="true">QPushButton {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #2196F3, stop: 1 #1976D2);
+    border: 1px solid #64B5F6;
+    border-radius: 8px;
+    color: #FFFFFF;
+    font-weight: bold;
+    font-size: 12px;
+    padding: 6px 12px;
+}
+QPushButton:hover {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #42A5F5, stop: 1 #2196F3);
+}
+QPushButton:pressed {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #1976D2, stop: 1 #1565C0);
+}</string>
+         </property>
+         <property name="text">
+          <string>Bắt đầu tương tác</string>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="2">
+        <widget class="QPushButton" name="edit_dic">
+         <property name="styleSheet">
+          <string notr="true">QPushButton {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #2196F3, stop: 1 #1976D2);
+    border: 1px solid #64B5F6;
+    border-radius: 8px;
+    color: #FFFFFF;
+    font-weight: bold;
+    font-size: 12px;
+    padding: 8px 16px;
+}
+QPushButton:hover {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #42A5F5, stop: 1 #2196F3);
+}
+QPushButton:pressed {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #1976D2, stop: 1 #E65100);
+}</string>
+         </property>
+         <property name="text">
+          <string>Chỉnh sửa từ điển</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="2">
+        <widget class="QPushButton" name="add_profile">
+         <property name="styleSheet">
+          <string notr="true">QPushButton {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #2196F3, stop: 1 #1976D2);
+    border: 1px solid #64B5F6;
+    border-radius: 8px;
+    color: #FFFFFF;
+    font-weight: bold;
+    font-size: 12px;
+    padding: 6px 12px;
+}
+QPushButton:hover {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #42A5F5, stop: 1 #2196F3);
+}
+QPushButton:pressed {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #1976D2, stop: 1 #1565C0);
+}</string>
+         </property>
+         <property name="text">
+          <string>Thêm profile</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="0">
+        <widget class="QLabel" name="label_2">
+         <property name="text">
+          <string>Token Chat_gpt</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="1" colspan="2">
+        <widget class="QLineEdit" name="lineEdit">
+         <property name="placeholderText">
+          <string>api_chat</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="1">
+        <widget class="QPushButton" name="add_img">
+         <property name="styleSheet">
+          <string notr="true">QPushButton {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #2196F3, stop: 1 #1976D2);
+    border: 1px solid #64B5F6;
+    border-radius: 8px;
+    color: #FFFFFF;
+    font-weight: bold;
+    font-size: 12px;
+    padding: 6px 12px;
+}
+QPushButton:hover {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #42A5F5, stop: 1 #2196F3);
+}
+QPushButton:pressed {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #1976D2, stop: 1 #1565C0);
+}</string>
+         </property>
+         <property name="text">
+          <string>Thêm ảnh</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="0">
+        <layout class="QHBoxLayout" name="horizontalLayout_5">
+         <item>
+          <widget class="QCheckBox" name="img">
+           <property name="text">
+            <string>Ảnh</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QCheckBox" name="nhandan">
+           <property name="text">
+            <string>Nhãn dán</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QCheckBox" name="gif">
+           <property name="text">
+            <string>GIF</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+       <item row="1" column="2">
+        <layout class="QFormLayout" name="formLayout">
+         <item row="0" column="0">
+          <widget class="QLabel" name="label_4">
+           <property name="text">
+            <string>API NST</string>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="1">
+          <widget class="QLineEdit" name="token_nst">
+           <property name="placeholderText">
+            <string>api_nst</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+       <item row="1" column="0">
+        <widget class="QCheckBox" name="cmt_ai">
+         <property name="text">
+          <string>Bình luận bằng AI</string>
+         </property>
+        </widget>
+       </item>
+       <item row="6" column="2">
+        <widget class="QPushButton" name="stop_all">
+         <property name="styleSheet">
+          <string notr="true">QPushButton {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #2196F3, stop: 1 #1976D2);
+    border: 1px solid #64B5F6;
+    border-radius: 8px;
+    color: #FFFFFF;
+    font-weight: bold;
+    font-size: 12px;
+    padding: 8px 16px;
+}
+QPushButton:hover {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #42A5F5, stop: 1 #2196F3);
+}
+QPushButton:pressed {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #1976D2, stop: 1 #2196F3);
+}
+</string>
+         </property>
+         <property name="text">
+          <string>Huỷ</string>
+         </property>
+        </widget>
+       </item>
+       <item row="5" column="2">
+        <widget class="QPushButton" name="delete_profile_btn">
+         <property name="styleSheet">
+          <string notr="true">QPushButton {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #2196F3, stop: 1 #1976D2);
+    border: 1px solid #64B5F6;
+    border-radius: 8px;
+    color: #FFFFFF;
+    font-weight: bold;
+    font-size: 12px;
+    padding: 8px 16px;
+}
+QPushButton:hover {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #42A5F5, stop: 1 #2196F3);
+}
+QPushButton:pressed {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #1976D2, stop: 1 #2196F3);
+}
+</string>
+         </property>
+         <property name="text">
+          <string>Xoá profile</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QLabel" name="name_2">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>10</y>
+        <width>1321</width>
+        <height>61</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QLabel {
+    background: #1A1A1A;
+    color: #E0E0E0;
+    border: 2px solid #2F2F2F;
+    border-radius: 14px;
+    font-weight: bold;
+    font-size: 28px;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    text-align: center;
+    padding: 8px;
+}</string>
+      </property>
+      <property name="text">
+       <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#00bcd4;&quot;&gt;ScanPostMeta v2&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; color:#00bcd4;&quot;&gt;&lt;br/&gt;&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QTableWidget" name="table_interaction">
+      <property name="geometry">
+       <rect>
+        <x>640</x>
+        <y>370</y>
+        <width>701</width>
+        <height>461</height>
+       </rect>
+      </property>
+     </widget>
+     <widget class="QTextEdit" name="nd_cmt">
+      <property name="geometry">
+       <rect>
+        <x>920</x>
+        <y>90</y>
+        <width>421</width>
+        <height>261</height>
+       </rect>
+      </property>
+      <property name="placeholderText">
+       <string>Nội dung </string>
+      </property>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="tab_2">
+     <attribute name="title">
+      <string>Lọc tương tác</string>
+     </attribute>
+     <widget class="QLabel" name="name_4">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>10</y>
+        <width>1321</width>
+        <height>61</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QLabel {
+    background: #1A1A1A;
+    color: #E0E0E0;
+    border: 2px solid #2F2F2F;
+    border-radius: 14px;
+    font-weight: bold;
+    font-size: 28px;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    text-align: center;
+    padding: 8px;
+}</string>
+      </property>
+      <property name="text">
+       <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#00bcd4;&quot;&gt;ScanPostMeta v2&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; color:#00bcd4;&quot;&gt;&lt;br/&gt;&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QTableWidget" name="table_2">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>310</y>
+        <width>621</width>
+        <height>501</height>
+       </rect>
+      </property>
+     </widget>
+     <widget class="QTableWidget" name="table_count">
+      <property name="geometry">
+       <rect>
+        <x>660</x>
+        <y>310</y>
+        <width>681</width>
+        <height>501</height>
+       </rect>
+      </property>
+     </widget>
+     <widget class="QWidget" name="verticalLayoutWidget_2">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>90</y>
+        <width>1321</width>
+        <height>188</height>
+       </rect>
+      </property>
+      <layout class="QVBoxLayout" name="verticalLayout_7">
+       <item>
+        <layout class="QFormLayout" name="formLayout_5">
+         <item row="0" column="0">
+          <widget class="QLabel" name="label_5">
+           <property name="text">
+            <string>API NST</string>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="1">
+          <widget class="QLineEdit" name="token_nst_2">
+           <property name="placeholderText">
+            <string>api_nst</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+       <item>
+        <layout class="QFormLayout" name="formLayout_2">
+         <item row="0" column="0">
+          <widget class="QRadioButton" name="time">
+           <property name="styleSheet">
+            <string notr="true">QRadioButton {
+    font-weight: bold;
+    color: #E0E0E0;
+    spacing: 8px;
+    font-size: 13px;
+}
+QRadioButton::indicator {
+    width: 18px;
+    height: 18px;
+    border-radius: 9px;
+    border: 2px solid #64B5F6;
+    background: #121212;
+}
+QRadioButton::indicator:checked {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #64B5F6, stop: 1 #1E88E5);
+}
+QRadioButton::indicator:hover {
+    border-color: #90CAF9;
+}</string>
+           </property>
+           <property name="text">
+            <string>⏰ Thời gian </string>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="1">
+          <layout class="QHBoxLayout" name="horizontalLayout">
+           <item>
+            <widget class="QLineEdit" name="time_from">
+             <property name="placeholderText">
+              <string>dd/mm/yyyy</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLineEdit" name="time_to">
+             <property name="placeholderText">
+              <string>dd/mm/yyyy</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </item>
+         <item row="1" column="0">
+          <widget class="QRadioButton" name="soluong">
+           <property name="styleSheet">
+            <string notr="true">QRadioButton {
+    font-weight: bold;
+    color: #E0E0E0;
+    spacing: 8px;
+    font-size: 13px;
+}
+QRadioButton::indicator {
+    width: 18px;
+    height: 18px;
+    border-radius: 9px;
+    border: 2px solid #64B5F6;
+    background: #121212;
+}
+QRadioButton::indicator:checked {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #64B5F6, stop: 1 #1E88E5);
+}
+QRadioButton::indicator:hover {
+    border-color: #90CAF9;
+}</string>
+           </property>
+           <property name="text">
+            <string>🔢 Số lượng</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="1">
+          <widget class="QSpinBox" name="inp_sl">
+           <property name="styleSheet">
+            <string notr="true">QSpinBox {
+    background: #1E1E1E;
+    color: #E0E0E0;
+    border: 1px solid #3A3A3A;
+    border-radius: 6px;
+    padding: 4px 8px;
+    font-size: 12px;
+    font-weight: bold;
+}
+QSpinBox:focus {
+    border: 1px solid #64B5F6;
+}
+QSpinBox:hover {
+    border: 1px solid #4A4A4A;
+}</string>
+           </property>
+           <property name="value">
+            <number>10</number>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+       <item>
+        <layout class="QHBoxLayout" name="horizontalLayout_4">
+         <item>
+          <layout class="QVBoxLayout" name="verticalLayout_6">
+           <item>
+            <widget class="QPushButton" name="get_posts_btn_2">
+             <property name="styleSheet">
+              <string notr="true">QPushButton {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #2196F3, stop: 1 #1976D2);
+    border: 1px solid #64B5F6;
+    border-radius: 8px;
+    color: #FFFFFF;
+    font-weight: bold;
+    font-size: 12px;
+    padding: 8px 16px;
+}
+QPushButton:hover {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #42A5F5, stop: 1 #2196F3);
+}
+QPushButton:pressed {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #1976D2, stop: 1 #1565C0);
+}</string>
+             </property>
+             <property name="text">
+              <string>Trực quan tương tác</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QPushButton" name="add_profile_2">
+             <property name="styleSheet">
+              <string notr="true">QPushButton {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #2196F3, stop: 1 #1976D2);
+    border: 1px solid #64B5F6;
+    border-radius: 8px;
+    color: #FFFFFF;
+    font-weight: bold;
+    font-size: 12px;
+    padding: 6px 12px;
+}
+QPushButton:hover {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #42A5F5, stop: 1 #2196F3);
+}
+QPushButton:pressed {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #1976D2, stop: 1 #1565C0);
+}</string>
+             </property>
+             <property name="text">
+              <string>Thêm profile</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </item>
+         <item>
+          <layout class="QVBoxLayout" name="verticalLayout_2">
+           <item>
+            <widget class="QPushButton" name="open_profile_2">
+             <property name="styleSheet">
+              <string notr="true">QPushButton {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #2196F3, stop: 1 #1976D2);
+    border: 1px solid #64B5F6;
+    border-radius: 8px;
+    color: #FFFFFF;
+    font-weight: bold;
+    font-size: 12px;
+    padding: 8px 16px;
+}
+QPushButton:hover {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #42A5F5, stop: 1 #2196F3);
+}
+QPushButton:pressed {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #1976D2, stop: 1 #00838F);
+}</string>
+             </property>
+             <property name="text">
+              <string>Mở profile</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QPushButton" name="delete_profile_btn_2">
+             <property name="styleSheet">
+              <string notr="true">QPushButton {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #2196F3, stop: 1 #1976D2);
+    border: 1px solid #64B5F6;
+    border-radius: 8px;
+    color: #FFFFFF;
+    font-weight: bold;
+    font-size: 12px;
+    padding: 8px 16px;
+}
+QPushButton:hover {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #42A5F5, stop: 1 #2196F3);
+}
+QPushButton:pressed {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #1976D2, stop: 1 #C62828);
+}</string>
+             </property>
+             <property name="text">
+              <string>Xoá profile</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </item>
+         <item>
+          <layout class="QVBoxLayout" name="verticalLayout_3">
+           <item>
+            <widget class="QPushButton" name="get_friend_btn">
+             <property name="styleSheet">
+              <string notr="true">QPushButton {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #2196F3, stop: 1 #1976D2);
+    border: 1px solid #64B5F6;
+    border-radius: 8px;
+    color: #FFFFFF;
+    font-weight: bold;
+    font-size: 12px;
+    padding: 8px 16px;
+}
+QPushButton:hover {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #42A5F5, stop: 1 #2196F3);
+}
+QPushButton:pressed {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #1976D2, stop: 1 #00838F);
+}</string>
+             </property>
+             <property name="text">
+              <string>👥Lấy danh sách bạn bè</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QPushButton" name="write_friends">
+             <property name="styleSheet">
+              <string notr="true">QPushButton {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #2196F3, stop: 1 #1976D2);
+    border: 1px solid #64B5F6;
+    border-radius: 8px;
+    color: #FFFFFF;
+    font-weight: bold;
+    font-size: 12px;
+    padding: 8px 16px;
+}
+QPushButton:hover {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #42A5F5, stop: 1 #2196F3);
+}
+QPushButton:pressed {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #1976D2, stop: 1 #2E7D32);
+}</string>
+             </property>
+             <property name="text">
+              <string>💾 Xuất danh sách bạn</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </item>
+         <item>
+          <layout class="QVBoxLayout" name="verticalLayout_4">
+           <item>
+            <widget class="QPushButton" name="get_posts_btn">
+             <property name="styleSheet">
+              <string notr="true">QPushButton {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #2196F3, stop: 1 #1976D2);
+    border: 1px solid #64B5F6;
+    border-radius: 8px;
+    color: #FFFFFF;
+    font-weight: bold;
+    font-size: 12px;
+    padding: 8px 16px;
+}
+QPushButton:hover {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #42A5F5, stop: 1 #2196F3);
+}
+QPushButton:pressed {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #1976D2, stop: 1 #E65100);
+}</string>
+             </property>
+             <property name="text">
+              <string>💾Thống kê tương tác </string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QPushButton" name="write_friends_2">
+             <property name="styleSheet">
+              <string notr="true">QPushButton {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #2196F3, stop: 1 #1976D2);
+    border: 1px solid #64B5F6;
+    border-radius: 8px;
+    color: #FFFFFF;
+    font-weight: bold;
+    font-size: 12px;
+    padding: 8px 16px;
+}
+QPushButton:hover {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #42A5F5, stop: 1 #2196F3);
+}
+QPushButton:pressed {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #1976D2, stop: 1 #2E7D32);
+}</string>
+             </property>
+             <property name="text">
+              <string>💾 Xuất danh sách điểm tương tác</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </item>
+        </layout>
+       </item>
+      </layout>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="tab_3">
+     <attribute name="title">
+      <string> Lọc bài viết</string>
+     </attribute>
+     <widget class="QTableWidget" name="table_loc">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>350</y>
+        <width>1321</width>
+        <height>431</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QTableWidget {
+   color: #E0E0E0;
+    gridline-color: #2A2A2A;
+    selection-background-color: #1E3A5F;
+    selection-color: #E0E0E0;
+    background: #121212;
+    border: 1px solid #2A2A2A;
+    border-radius: 6px;
+}
+QHeaderView::section {
+    background: #1A1A1A;
+    color: #E0E0E0;
+    padding: 6px;
+    border: 1px solid #2A2A2A;
+    font-weight: bold;
+}
+QTableCornerButton::section {
+    background: #1A1A1A;
+    border: 1px solid #2A2A2A;
+}
+QTableWidget::item {
+    padding: 6px;
+}</string>
+      </property>
+      <property name="alternatingRowColors">
+       <bool>true</bool>
+      </property>
+     </widget>
+     <widget class="QLabel" name="status">
+      <property name="geometry">
+       <rect>
+        <x>690</x>
+        <y>10</y>
+        <width>47</width>
+        <height>13</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+     </widget>
+     <widget class="QLabel" name="name">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>0</y>
+        <width>1311</width>
+        <height>61</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QLabel {
+    background: #1A1A1A;
+    color: #E0E0E0;
+    border: 2px solid #2F2F2F;
+    border-radius: 14px;
+    font-weight: bold;
+    font-size: 28px;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    text-align: center;
+    padding: 8px;
+}</string>
+      </property>
+      <property name="text">
+       <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#ff5722;&quot;&gt;S&lt;/span&gt;&lt;span style=&quot; color:#e91e63;&quot;&gt;c&lt;/span&gt;&lt;span style=&quot; color:#9c27b0;&quot;&gt;a&lt;/span&gt;&lt;span style=&quot; color:#673ab7;&quot;&gt;n&lt;/span&gt;&lt;span style=&quot; color:#3f51b5;&quot;&gt;P&lt;/span&gt;&lt;span style=&quot; color:#2196f3;&quot;&gt;o&lt;/span&gt;&lt;span style=&quot; color:#00bcd4;&quot;&gt;s&lt;/span&gt;&lt;span style=&quot; color:#009688;&quot;&gt;t&lt;/span&gt;&lt;span style=&quot; color:#4caf50;&quot;&gt;M&lt;/span&gt;&lt;span style=&quot; color:#8bc34a;&quot;&gt;e&lt;/span&gt;&lt;span style=&quot; color:#cddc39;&quot;&gt;t&lt;/span&gt;&lt;span style=&quot; color:#ffeb3b;&quot;&gt;a &lt;/span&gt;&lt;span style=&quot; color:#ff9800;&quot;&gt;v2.2&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QWidget" name="gridLayoutWidget">
+      <property name="geometry">
+       <rect>
+        <x>160</x>
+        <y>300</y>
+        <width>571</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <layout class="QGridLayout" name="gridLayout">
+       <item row="0" column="0">
+        <widget class="QSpinBox" name="inp_loc">
+         <property name="styleSheet">
+          <string notr="true">QSpinBox {
+    background: #1E1E1E;
+    color: #E0E0E0;
+    border: 1px solid #3A3A3A;
+    border-radius: 6px;
+    padding: 4px 8px;
+    font-size: 12px;
+    font-weight: bold;
+}
+QSpinBox:focus {
+    border: 1px solid #64B5F6;
+}
+QSpinBox:hover {
+    border: 1px solid #4A4A4A;
+}</string>
+         </property>
+         <property name="value">
+          <number>5</number>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="1">
+        <widget class="QPushButton" name="loc_btn">
+         <property name="styleSheet">
+          <string notr="true">QPushButton {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #2196F3, stop: 1 #1976D2);
+    border: 1px solid #64B5F6;
+    border-radius: 8px;
+    color: #FFFFFF;
+    font-weight: bold;
+    font-size: 12px;
+    padding: 6px 12px;
+}
+QPushButton:hover {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #42A5F5, stop: 1 #2196F3);
+}
+QPushButton:pressed {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #1976D2, stop: 1 #6A1B9A);
+}</string>
+         </property>
+         <property name="text">
+          <string>Lọc</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="3">
+        <widget class="QPushButton" name="duyet_btn">
+         <property name="styleSheet">
+          <string notr="true">QPushButton {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #2196F3, stop: 1 #1976D2);
+    border: 1px solid #64B5F6;
+    border-radius: 8px;
+    color: #FFFFFF;
+    font-weight: bold;
+    font-size: 12px;
+    padding: 6px 12px;
+}
+QPushButton:hover {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #42A5F5, stop: 1 #2196F3);
+}
+QPushButton:pressed {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #1976D2, stop: 1 #2E7D32);
+}</string>
+         </property>
+         <property name="text">
+          <string>Duyệt</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="2">
+        <widget class="QPushButton" name="xuat_file_btn">
+         <property name="styleSheet">
+          <string notr="true">QPushButton {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #2196F3, stop: 1 #1976D2);
+    border: 1px solid #64B5F6;
+    border-radius: 8px;
+    color: #FFFFFF;
+    font-weight: bold;
+    font-size: 12px;
+    padding: 6px 12px;
+}
+QPushButton:hover {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #42A5F5, stop: 1 #2196F3);
+}
+QPushButton:pressed {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #1976D2, stop: 1 #6A1B9A);
+}</string>
+         </property>
+         <property name="text">
+          <string>Xuất file</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QLabel" name="label">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>310</y>
+        <width>131</width>
+        <height>28</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QLabel {
+    color: #37474F;
+    font-weight: bold;
+    font-size: 12px;
+}</string>
+      </property>
+      <property name="text">
+       <string>Số bài viết/năm :</string>
+      </property>
+     </widget>
+     <widget class="QWidget" name="formLayoutWidget_4">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>260</y>
+        <width>711</width>
+        <height>32</height>
+       </rect>
+      </property>
+      <layout class="QFormLayout" name="formLayout_4">
+       <item row="0" column="0">
+        <widget class="QLabel" name="label_3">
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+    color: #37474F;
+    font-weight: bold;
+    font-size: 12px;
+}</string>
+         </property>
+         <property name="text">
+          <string>Thời gian</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="1">
+        <layout class="QHBoxLayout" name="horizontalLayout_3">
+         <item>
+          <widget class="QLineEdit" name="Year_from">
+           <property name="styleSheet">
+            <string notr="true">QLineEdit {
+    background: #1E1E1E;
+    color: #E0E0E0;
+    border: 1px solid #3A3A3A;
+    border-radius: 6px;
+    padding: 4px 8px;
+    font-size: 12px;
+}
+QLineEdit:focus {
+    border: 1px solid #64B5F6;
+}
+QLineEdit:hover {
+    border: 1px solid #4A4A4A;
+}</string>
+           </property>
+           <property name="placeholderText">
+            <string>Từ năm...</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QLineEdit" name="Year_to">
+           <property name="styleSheet">
+            <string notr="true">QLineEdit {
+    background: #1E1E1E;
+    color: #E0E0E0;
+    border: 1px solid #3A3A3A;
+    border-radius: 6px;
+    padding: 4px 8px;
+    font-size: 12px;
+}
+QLineEdit:focus {
+    border: 1px solid #64B5F6;
+}
+QLineEdit:hover {
+    border: 1px solid #4A4A4A;
+}</string>
+           </property>
+           <property name="placeholderText">
+            <string>Đến năm...</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QPlainTextEdit" name="Ids">
+      <property name="geometry">
+       <rect>
+        <x>1090</x>
+        <y>80</y>
+        <width>251</width>
+        <height>249</height>
+       </rect>
+      </property>
+      <property name="placeholderText">
+       <string>Danh sách ID</string>
+      </property>
+     </widget>
+     <widget class="QWidget" name="verticalLayoutWidget_3">
+      <property name="geometry">
+       <rect>
+        <x>739</x>
+        <y>80</y>
+        <width>341</width>
+        <height>261</height>
+       </rect>
+      </property>
+      <layout class="QVBoxLayout" name="verticalLayout_5">
+       <item>
+        <widget class="QPushButton" name="read_list_id">
+         <property name="styleSheet">
+          <string notr="true">QPushButton {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #2196F3, stop: 1 #1976D2);
+    border: 1px solid #64B5F6;
+    border-radius: 8px;
+    color: #FFFFFF;
+    font-weight: bold;
+    font-size: 12px;
+    padding: 6px 12px;
+}
+QPushButton:hover {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #42A5F5, stop: 1 #2196F3);
+}
+QPushButton:pressed {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #1976D2, stop: 1 #C62828);
+}</string>
+         </property>
+         <property name="text">
+          <string>Đọc danh sách ID</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="read_list_cookies">
+         <property name="styleSheet">
+          <string notr="true">QPushButton {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #2196F3, stop: 1 #1976D2);
+    border: 1px solid #64B5F6;
+    border-radius: 8px;
+    color: #FFFFFF;
+    font-weight: bold;
+    font-size: 12px;
+    padding: 6px 12px;
+}
+QPushButton:hover {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #42A5F5, stop: 1 #2196F3);
+}
+QPushButton:pressed {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #1976D2, stop: 1 #6A1B9A);
+}</string>
+         </property>
+         <property name="text">
+          <string>Đọc danh sách cookies</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="Load_token">
+         <property name="styleSheet">
+          <string notr="true">QPushButton {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #2196F3, stop: 1 #1976D2);
+    border: 1px solid #64B5F6;
+    border-radius: 8px;
+    color: #FFFFFF;
+    font-weight: bold;
+    font-size: 12px;
+    padding: 6px 12px;
+}
+QPushButton:hover {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #42A5F5, stop: 1 #2196F3);
+}
+QPushButton:pressed {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #1976D2, stop: 1 #E65100);
+}</string>
+         </property>
+         <property name="text">
+          <string>Load_token</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="Load_cookies">
+         <property name="styleSheet">
+          <string notr="true">QPushButton {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #2196F3, stop: 1 #1976D2);
+    border: 1px solid #64B5F6;
+    border-radius: 8px;
+    color: #FFFFFF;
+    font-weight: bold;
+    font-size: 12px;
+    padding: 6px 12px;
+}
+QPushButton:hover {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #42A5F5, stop: 1 #2196F3);
+}
+QPushButton:pressed {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #1976D2, stop: 1 #00838F);
+}</string>
+         </property>
+         <property name="text">
+          <string>Load_cookies</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QTextEdit" name="cookies_tokens">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>70</y>
+        <width>711</width>
+        <height>181</height>
+       </rect>
+      </property>
+     </widget>
+    </widget>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1381</width>
+     <height>21</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

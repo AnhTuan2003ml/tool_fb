@@ -1,0 +1,98 @@
+[
+  {
+    "timestamp": "2025-11-14 19:25:31",
+    "post_id": "100013681742807_2244005779398792",
+    "reaction_type": "love",
+    "comment_content": "giỏi ghê",
+    "image_path": null,
+    "sticker_category": "love",
+    "gif_category": null,
+    "success": true,
+    "error_msg": null,
+    "profile_id": null
+  },
+  {
+    "timestamp": "2025-11-14 19:26:10",
+    "post_id": "100013681742807_2041181346347904",
+    "reaction_type": "wow",
+    "comment_content": "giỏi ghê",
+    "image_path": null,
+    "sticker_category": "wow",
+    "gif_category": null,
+    "success": true,
+    "error_msg": null,
+    "profile_id": null
+  },
+  {
+    "timestamp": "2025-11-14 19:55:03",
+    "post_id": "100076928139745_680753791165553",
+    "reaction_type": "like",
+    "comment_content": "giỏi ghê",
+    "image_path": null,
+    "sticker_category": "like",
+    "gif_category": null,
+    "success": true,
+    "error_msg": null,
+    "profile_id": null
+  },
+  {
+    "timestamp": "2025-11-14 20:37:15",
+    "post_id": "100076928139745_680753791165553",
+    "reaction_type": "care",
+    "comment_content": "đẹp trai quá",
+    "image_path": null,
+    "sticker_category": "care",
+    "gif_category": null,
+    "success": false,
+    "error_msg": "Message: invalid session id\nStacktrace:\n\tGetHandleVerifier [0x0x7ff7b1c7fca5+79861]\n\tGetHandleVerifier [0x0x7ff7b1c7fd00+79952]\n\t(No symbol) [0x0x7ff7b19fc8fc]\n\t(No symbol) [0x0x7ff7b1a4438d]\n\t(No symbol) [0x0x7ff7b1a7c9a2]\n\t(No symbol) [0x0x7ff7b1a77374]\n\t(No symbol) [0x0x7ff7b1a7642a]\n\t(No symbol) [0x0x7ff7b19c7075]\n\tGetHandleVerifier [0x0x7ff7b1f3b9dd+2946349]\n\tGetHandleVerifier [0x0x7ff7b1f35c5a+2922410]\n\tGetHandleVerifier [0x0x7ff7b1f559e7+3052855]\n\tGetHandleVerifier [0x0x7ff7b1c9aa8e+189918]\n\tGetHandleVerifier [0x0x7ff7b1ca2a2f+222591]\n\t(No symbol) [0x0x7ff7b19c602c]\n\tGetHandleVerifier [0x0x7ff7b206e408+4202328]\n\tBaseThreadInitThunk [0x0x7ffde1837374+20]\n\tRtlUserThreadStart [0x0x7ffde1e7cc91+33]\n",
+    "profile_id": null
+  },
+  {
+    "timestamp": "2025-11-14 21:19:45",
+    "post_id": "100013681742807_2244005779398792",
+    "reaction_type": "like",
+    "comment_content": "đẹp trai quá",
+    "image_path": null,
+    "sticker_category": "like",
+    "gif_category": null,
+    "success": true,
+    "error_msg": null,
+    "profile_id": null
+  },
+  {
+    "timestamp": "2025-11-14 21:20:24",
+    "post_id": "100013681742807_2041181346347904",
+    "reaction_type": "care",
+    "comment_content": "đẹp trai quá",
+    "image_path": null,
+    "sticker_category": "care",
+    "gif_category": null,
+    "success": true,
+    "error_msg": null,
+    "profile_id": null
+  },
+  {
+    "timestamp": "2025-11-14 21:37:02",
+    "post_id": "100013681742807_2244005779398792",
+    "reaction_type": "wow",
+    "comment_content": "giỏi ghê",
+    "image_path": null,
+    "sticker_category": "wow",
+    "gif_category": null,
+    "success": true,
+    "error_msg": null,
+    "profile_id": null
+  },
+  {
+    "timestamp": "2025-11-14 21:37:50",
+    "post_id": "100013681742807_2041181346347904",
+    "reaction_type": "wow",
+    "comment_content": "giỏi ghê",
+    "image_path": null,
+    "sticker_category": "wow",
+    "gif_category": null,
+    "success": true,
+    "error_msg": null,
+    "profile_id": null
+  }
+]
